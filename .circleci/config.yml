@@ -44,7 +44,7 @@ parameters:
 executors:
   jdk-executor:
     docker:
-      - image: cimg/openjdk:11.0.22
+      - image: cimg/openjdk:11.0.33
         <<: *docker_auth
     <<: *resource_class
     <<: *work_directory
