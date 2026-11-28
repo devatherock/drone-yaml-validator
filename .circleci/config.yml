@@ -19,7 +19,7 @@ work_directory: &work_directory
   working_directory: ~/drone-yaml-validator
 
 resource_class: &resource_class
-  resource_class: small
+  resource_class: medium
 
 release_filter: &release_filter
   filters:
