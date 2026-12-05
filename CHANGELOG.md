@@ -11,6 +11,7 @@
 - fix(deps): update dependency org.yaml:snakeyaml to v2.7
 - chore(deps): update cimg/openjdk docker tag to v11.0.33
 - chore(deps): update gradle to v7.6.6
+- fix(deps): update dependency org.codehaus.groovy:groovy to v3.0.25
 
 ## [3.2.0] - 2024-05-01
 ### Added
