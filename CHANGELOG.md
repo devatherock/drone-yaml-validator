@@ -13,6 +13,7 @@
 - chore(deps): update gradle to v7.6.6
 - chore(deps): update busybox docker tag to v1.38.0
 - chore(deps): update plugin com.diffplug.spotless to v7.2.1
+- chore(deps): update cimg/openjdk docker tag to v25
 
 ## [3.2.0] - 2024-05-01
 ### Added
