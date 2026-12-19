@@ -10,6 +10,7 @@
 - chore(deps): update plugin com.diffplug.spotless to v7.2.1
 - fix(deps): update dependency org.objenesis:objenesis to v3.6
 - fix(deps): update spock monorepo to v2.5-groovy-3.0
+- fix(deps): update spock monorepo to v2.5-groovy-6.0
 
 ## [3.2.0] - 2024-05-01
 ### Added
